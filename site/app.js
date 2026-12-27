@@ -20,8 +20,8 @@ const SHELL_STR = {
   'shell.home': { en: 'outils-sols', fr: 'outils-sols' },
   'shell.tabs': { en: 'Tools', fr: 'Outils' },
   footer: {
-    en: 'Independent personal project, no tracking. Texts and drawings are original; the photo is credited where it is shown; facts come from the sources listed on the page.',
-    fr: 'Projet personnel indépendant, sans pistage. Textes et dessins originaux ; la photo est créditée là où elle apparaît ; les faits viennent des sources citées sur la page.',
+    en: 'No tracking. The photo is credited where it is shown; facts come from the sources listed on the page.',
+    fr: 'Sans pistage. La photo est créditée là où elle apparaît ; les faits viennent des sources citées sur la page.',
   },
 };
 

@@ -184,9 +184,7 @@ checked for colour-vision deficiency); triangle classes are
 filled by texture group with an ordinal earthy ramp; classes are told apart
 by direct labels and gaps, not by a dozen hues.
 
-## Licence and credits
+## Source licences and credits
 
-Code: MIT, see [LICENSE](LICENSE). Text, data tables and our own drawings:
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), unless
-stated otherwise. Third-party images keep their own licence as credited.
-The one photograph (soil jar test, by Chaojoker, Wikimedia Commons, CC BY-SA 3.0) keeps its own licence; our resized version is shared under CC BY-SA 3.0, as credited where it is shown.
+Third-party images keep their own licence as credited.
+The one photograph (soil jar test, by Chaojoker, Wikimedia Commons, CC BY-SA 3.0) keeps its own licence; the resized version is shared under CC BY-SA 3.0, as credited where it is shown.
